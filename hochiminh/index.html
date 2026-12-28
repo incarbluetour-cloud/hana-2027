@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>하나손해보험 · 2027 해외 인센티브 여행 참가 신청 (상하이 / 호치민)</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://incarbluetour-cloud.github.io/hana-2027/hochiminh/">
+<meta property="og:title" content="하나손해보험 · 2027 해외 인센티브 여행 참가 신청 (상하이 / 호치민)">
+<meta property="og:description" content="일정 선택 · 신청 · 여권 등록을 한 번에">
+<meta property="og:image" content="https://incarbluetour-cloud.github.io/hana-2027/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#14213d; --sub:#5b6478; --line:#e3e7ef; --bg:#f4f6fa;
+    --brand:#008E71; --brand-dark:#006F58; --brand-weak:#e6f4f1;
+    --ok:#127a4b; --ok-weak:#e6f4ec; --err:#c62828; --err-weak:#fdecec; --r:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    -webkit-font-smoothing:antialiased;word-break:keep-all}
+  .wrap{max-width:520px;margin:0 auto;padding:24px 18px 36px}
+
+  /* 하나손해보험 브랜드 헤더 */
+  .brand-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+  .logo-box{display:flex;align-items:center}
+  .hana-svg{height:30px;width:auto;display:block}
+  .host-badge{font-size:12px;font-weight:700;color:var(--brand);background:var(--brand-weak);padding:5px 10px;border-radius:999px;white-space:nowrap}
+
+  h1{font-size:26px;line-height:1.3;margin:0 0 8px;font-weight:800;letter-spacing:-.02em}
+  .lead{font-size:15px;line-height:1.6;color:var(--sub);margin:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;margin-top:16px;box-shadow:0 2px 10px rgba(20,33,61,.03)}
+  h2{font-size:19px;margin:0 0 4px;font-weight:700;letter-spacing:-.01em}
+  .desc{font-size:14px;color:var(--sub);margin:0;line-height:1.55}
+  .step{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;margin:0 0 10px}
+  .step i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--brand);color:#fff;font-size:12px;
+    display:flex;align-items:center;justify-content:center}
+  .sect{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+  .sect:first-child{margin-top:0;padding-top:0;border-top:0}
+  label.f{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+  input[type=text],input[type=tel],select{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #cfd5e1;
+    border-radius:10px;background:#fff;color:var(--ink);-webkit-appearance:none}
+  input:focus,select:focus{outline:2px solid var(--brand);outline-offset:-1px;border-color:transparent}
+  .btn{display:block;width:100%;margin-top:20px;font:inherit;font-size:16px;font-weight:700;padding:15px;border:0;
+    border-radius:12px;background:var(--brand);color:#fff;cursor:pointer;text-align:center;text-decoration:none}
+  .btn:hover:not([disabled]){background:var(--brand-dark)}
+  .btn[disabled]{opacity:.45;cursor:default}
+  .btn.line{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .link{display:block;width:100%;font:inherit;font-size:14px;color:var(--sub);background:none;border:0;padding:0;cursor:pointer;
+    margin-top:16px;text-align:center;text-decoration:underline}
+  .msg{display:none;margin-top:14px;font-size:14px;line-height:1.5;padding:12px 14px;border-radius:10px}
+  .msg.err{display:block;background:var(--err-weak);color:var(--err)}
+  .msg.info{display:block;background:var(--ok-weak);color:var(--ok)}
+
+  /* 지역 · 출발일 */
+  .regions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .region{font:inherit;text-align:left;border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:16px 14px;cursor:pointer;color:var(--ink)}
+  .region b{display:block;font-size:18px;font-weight:800}
+  .region.att{text-align:center}
+  .region span{font-size:13px;color:var(--sub)}
+  .region.on{border-color:var(--brand);background:var(--brand-weak)}
+  .region.on span{color:var(--brand);font-weight:600}
+  .dates{display:flex;flex-direction:column;gap:8px}
+  .date{font:inherit;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--line);
+    border-radius:12px;background:#fff;padding:14px;cursor:pointer;color:var(--ink);font-size:15px;font-weight:600}
+  .date small{flex:none;font-size:12px;font-weight:700;color:var(--brand)}
+  .date[disabled] small{color:var(--sub)}
+  .date.on{border-color:var(--brand);background:var(--brand-weak)}
+  .date[disabled]{opacity:.45;cursor:default}
+  .pick-hint{font-size:14px;color:var(--sub);margin:0}
+
+  /* 홈 */
+  .hello{font-size:20px;font-weight:800;margin:0}
+  .summary{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--brand)}
+  .chip{flex:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px}
+  .chip.no{background:var(--err-weak);color:var(--err)}
+  .chip.yes{background:var(--ok-weak);color:var(--ok)}
+  .who{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+  .who:first-child{border-top:0}
+  .who b{font-size:15px}
+  .who small{display:block;font-size:12px;color:var(--sub);margin-top:2px}
+  .sec{margin-top:26px}
+  .sec h3{font-size:15px;margin:0 0 10px;color:var(--sub);font-weight:700}
+  .notice{background:var(--brand-weak);border-radius:12px;padding:14px 16px;margin-top:10px}
+  .notice b{display:block;font-size:15px;color:var(--brand-dark)}
+  .notice p{margin:4px 0 0;font-size:14px;line-height:1.55;white-space:pre-line}
+  .day{display:grid;grid-template-columns:12px 1fr;gap:12px;padding-bottom:16px;position:relative}
+  .day::before{content:"";position:absolute;left:5px;top:16px;bottom:0;width:2px;background:var(--line)}
+  .day:last-child{padding-bottom:0}
+  .day:last-child::before{display:none}
+  .day i{width:12px;height:12px;border-radius:50%;background:var(--brand);margin-top:5px}
+  .day b{font-size:15px}
+  .day p{margin:4px 0 0;font-size:14px;color:var(--sub);line-height:1.6;white-space:pre-line}
+  .file{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+  .file:first-of-type{border-top:0;padding-top:4px}
+  .file div{flex:1;min-width:0}
+  .file b{display:block;font-size:15px}
+  .file p{margin:3px 0 0;font-size:13px;color:var(--sub);line-height:1.5}
+  .file a{flex:none;font-size:14px;font-weight:700;color:var(--brand);text-decoration:none;border:1px solid var(--brand);
+    border-radius:10px;padding:8px 14px}
+
+  /* 동의 및 여권 등록 */
+  .agree{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .agree .row{display:flex;align-items:flex-start;gap:10px;padding:13px 14px;border-top:1px solid var(--line)}
+  .agree .row:first-child{border-top:0;background:#fafbfd}
+  .agree input[type=checkbox]{width:20px;height:20px;margin:1px 0 0;accent-color:var(--brand);flex:none}
+  .agree .t{flex:1;font-size:14px;line-height:1.45}
+  .agree .t small{display:block;font-weight:400;color:var(--sub);margin-top:2px}
+  .agree .req{color:var(--brand);font-weight:700;margin-right:2px}
+  .agree button.more{flex:none;font:inherit;font-size:13px;color:var(--sub);background:none;border:0;padding:0 2px;
+    text-decoration:underline;cursor:pointer}
+  .agree .detail{display:none;font-size:13px;line-height:1.6;color:var(--sub);padding:0 14px 14px 44px}
+  .agree .detail.on{display:block}
+  .agree .detail dl{margin:0;display:grid;grid-template-columns:84px 1fr;gap:2px 8px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .agree .detail dt{font-weight:600;color:var(--ink)}
+  .agree .detail dd{margin:0}
+  .tips{margin:0 0 4px;padding:0;list-style:none;font-size:13px;color:var(--sub);line-height:1.7}
+  .tips li::before{content:"·";margin-right:6px;color:var(--brand);font-weight:800}
+  .trav{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}
+  .trav-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .trav-h b{font-size:15px}
+  .trav input[type=text]{margin-bottom:10px}
+  .drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:96px;
+    border:1.5px dashed #b9c3d6;border-radius:12px;background:#fafbfd;cursor:pointer;text-align:center;padding:14px}
+  .drop b{font-size:15px;color:var(--brand)}
+  .drop span{font-size:13px;color:var(--sub)}
+  .trav input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+  .picked{display:none;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:10px}
+  .picked.on{display:flex}
+  .picked img{width:84px;height:60px;object-fit:cover;border-radius:6px;background:#eef1f6}
+  .picked .pdf{width:84px;height:60px;border-radius:6px;background:#eef1f6;display:flex;align-items:center;justify-content:center;
+    font-weight:800;color:var(--sub);font-size:13px}
+  .picked .meta{flex:1;min-width:0;font-size:13px;color:var(--sub)}
+  .picked .meta div:first-child{color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .picked button{font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}
+
+  footer{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);text-align:center}
+  .contact{display:flex;gap:8px;justify-content:center}
+  .contact a{flex:1;max-width:200px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:700;
+    text-decoration:none;border-radius:10px;padding:12px 10px}
+  .contact .tel{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .contact .kakao{background:#FEE500;color:#191919}
+  .contact svg{width:18px;height:18px;flex:none}
+  .legal{margin:16px 0 0;font-size:12px;color:var(--sub);line-height:1.7}
+  .hide{display:none !important}
+  .loading-overlay{position:fixed;inset:0;background:rgba(244,246,250,.85);display:flex;align-items:center;justify-content:center;z-index:99;font-weight:700;color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="loading-overlay" id="loader">일정 및 좌석 정보를 불러오는 중입니다…</div>
+<div class="wrap">
+  <header>
+    <div class="brand-header">
+      <div class="logo-box" aria-label="하나손해보험">
+        <!-- 하나손해보험 가로형 국문 심볼+워드마크 벡터 (고해상도) -->
+        <svg class="hana-svg" viewBox="0 0 235 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="17.5" cy="5.5" r="4.2" fill="#D71920"/>
+          <path d="M2.5 13.5C9.5 14.8 25.5 14.8 32.5 13.5C33.4 13.3 33.8 14.4 33.1 15C28.8 18.4 22.8 19.6 17.5 19.6C12.2 19.6 6.2 18.4 1.9 15C1.2 14.4 1.6 13.3 2.5 13.5Z" fill="#008E71"/>
+          <path d="M17.5 21.8C11.8 21.8 8.2 25.6 8.2 30.2C8.2 33.3 10.3 35.6 12.8 35.6C14.8 35.6 16.2 34.2 16.2 32.5C16.2 31.1 15.1 30.1 13.8 30.1C12.8 30.1 12.1 30.7 12.1 31.4C11.3 30.9 11.1 29.9 11.4 28.8C12 26.7 14.2 25.5 16.7 25.5C19.6 25.5 21.3 27.6 21.3 30.6C21.3 34.4 18.8 38.2 15.6 40.6C15.1 41 15.6 41.7 16.2 41.4C22.2 38.4 25.6 33.2 25.6 28.4C25.6 24.4 22.3 21.8 17.5 21.8Z" fill="#008E71"/>
+          <text x="43" y="31.5" fill="#008E71" font-family="'Pretendard Variable','Malgun Gothic',sans-serif" font-size="25.5" font-weight="800" letter-spacing="-0.04em">하나손해보험</text>
+        </svg>
+      </div>
+      <span class="host-badge" id="collectorBadge">주관 · 블루투어</span>
+    </div>
+    <h1>2025년 11월 ~ 12월 여행 시상</h1>
+  </header>
+
+  <!-- 1. 신청 -->
+  <form class="card" id="apply" autocomplete="off" novalidate>
+    <div class="sect">
+      <p class="step"><i>1</i>여행지</p>
+      <div class="regions" id="regions"></div>
+    </div>
+    <div class="sect">
+      <p class="step" id="attendStep"><i>2</i>참석 여부</p>
+      <div class="regions" id="attend" role="group" aria-labelledby="attendStep">
+        <button type="button" class="region att" data-v="참석" aria-pressed="false"><b>참석</b></button>
+        <button type="button" class="region att" data-v="불참" aria-pressed="false"><b>불참</b></button>
+      </div>
+    </div>
+    <div class="sect" id="dateSect">
+      <p class="step"><i>2</i>출발일</p>
+      <p class="pick-hint" id="dateHint">여행지를 먼저 골라 주세요.</p>
+      <div class="dates" id="dates"></div>
+    </div>
+    <div class="sect">
+      <p class="step"><i>3</i>신청자 정보</p>
+      <label class="f" for="name">성함</label>
+      <input type="text" id="name" placeholder="홍길동" autocomplete="name">
+      <label class="f" for="phone">휴대전화 번호</label>
+      <input type="tel" id="phone" class="phone" placeholder="010-0000-0000" inputmode="numeric" autocomplete="tel" maxlength="13">
+      <label class="f" for="emp">사번</label>
+      <input type="text" id="emp" placeholder="사번 입력" inputmode="text">
+    </div>
+    <div class="sect">
+      <p class="step"><i>4</i>개인정보 동의</p>
+      <div class="agree">
+        <div class="row">
+          <input type="checkbox" id="cAll"><label class="t" for="cAll"><b>아래 내용에 모두 동의합니다</b>
+            <small>참석하시는 분은 신청 후 여권 사본을 등록합니다.</small></label>
+        </div>
+        <div class="row">
+          <input type="checkbox" class="c" id="cPrivacy"><label class="t" for="cPrivacy"><span class="req">[필수]</span>개인정보 수집·이용 동의</label>
+          <button type="button" class="more" data-for="dPrivacy">보기</button>
+        </div>
+        <div class="detail" id="dPrivacy"><dl>
+          <dt>수집 항목</dt><dd>성함, 휴대폰 번호, 소속, 사번, 여행지·출발일·인원, 일행 성함</dd>
+          <dt>이용 목적</dt><dd>참가 신청 확인, 참가 대상 확인, 일정 안내 및 행사 운영</dd>
+          <dt>보유 기간</dt><dd><span data-cfg="retention"></span> 파기</dd>
+          <dt>거부 권리</dt><dd>동의를 거부할 수 있으며, 거부 시 참가 신청이 어렵습니다.</dd>
+        </dl></div>
+        <div class="row">
+          <input type="checkbox" class="c" id="cUnique"><label class="t" for="cUnique"><span class="req">[필수]</span>고유식별정보·국외 이전 동의</label>
+          <button type="button" class="more" data-for="dUnique">보기</button>
+        </div>
+        <div class="detail" id="dUnique"><dl>
+          <dt>처리 항목</dt><dd>여권 사본(여권번호, 영문 성명, 생년월일, 성별, 국적, 만료일, 사진)</dd>
+          <dt>이용 목적</dt><dd>항공권 발권, 숙소 예약, 여행자보험 가입, 출입국 수속, 현지 행사 진행</dd>
+          <dt>이전받는 자</dt><dd data-cfg="thirdParties"></dd>
+          <dt>이전 국가</dt><dd data-cfg="thirdCountries"></dd>
+          <dt>이전 시기·방법</dt><dd>출발 전 예약·수배 시 정보통신망으로 전송</dd>
+          <dt>보유 기간</dt><dd><span data-cfg="retention"></span> 파기 (이전받는 자는 목적 달성 후 지체 없이 파기)</dd>
+          <dt>거부 권리</dt><dd>동의를 거부할 수 있으며, 거부 시 항공권 발권과 참가가 어렵습니다.</dd>
+        </dl></div>
+      </div>
+    </div>
+    <div class="msg" id="m1"></div>
+    <button class="btn" id="b1" type="submit">신청하기</button>
+    <button class="link" id="goLogin" type="button">이미 신청하셨나요? 신청 확인 · 여권 등록</button>
+  </form>
+
+  <!-- 2. 신청 확인 -->
+  <form class="card hide" id="login" autocomplete="off" novalidate>
+    <h2>신청 확인</h2>
+    <p class="desc">신청 때 입력한 성함, 휴대전화 번호, 사번으로 확인합니다.</p>
+    <label class="f" for="lname">성함</label>
+    <input type="text" id="lname" placeholder="홍길동" autocomplete="name">
+    <label class="f" for="lphone">휴대전화 번호</label>
+    <input type="tel" id="lphone" class="phone" placeholder="010-0000-0000" inputmode="numeric" autocomplete="tel" maxlength="13">
+    <label class="f" for="lemp">사번</label>
+    <input type="text" id="lemp" placeholder="사번 입력" inputmode="text">
+    <div class="msg" id="mL"></div>
+    <button class="btn" id="bL" type="submit">확인</button>
+    <button class="link" type="button" data-go="apply">← 처음으로</button>
+  </form>
+
+  <!-- 3. 홈 -->
+  <section class="hide" id="home">
+    <div class="card">
+      <p class="hello" id="hello"></p>
+      <p class="summary" id="summary"></p>
+      <div class="msg" id="mHome"></div>
+      <div class="sect hide" id="passSect" style="margin-top:18px;padding-top:16px">
+        <h2>여권 사본</h2>
+        <p class="desc" id="pDesc"></p>
+        <div id="whoList" style="margin-top:8px"></div>
+        <button class="btn" id="goPassport" type="button"></button>
+      </div>
+      <button class="link" id="goChange" type="button">신청 내용 변경</button>
+    </div>
+    <div class="card hide" id="infoCard">
+      <h2>일정 · 자료</h2>
+      <div id="notices"></div>
+      <div class="sec hide" id="secDays"><h3>일정</h3><div id="days"></div></div>
+      <div class="sec hide" id="secFiles"><h3>자료</h3><div id="files"></div></div>
+    </div>
+  </section>
+
+  <!-- 4. 여권 등록 -->
+  <form class="card hide" id="passport" novalidate>
+    <h2>여권 사본 등록</h2>
+    <p class="summary" id="pSummary"></p>
+    <p class="desc" style="margin-top:6px">항공권 발권에 쓰입니다.</p>
+    <div class="sect">
+      <h3 style="font-size:16px;margin:0 0 10px">여권 사진</h3>
+      <ul class="tips">
+        <li>사진이 있는 면 전체가 나오게, 빛 반사 없이</li>
+        <li>유효기간이 귀국일 기준 6개월 이상 남았는지 확인</li>
+        <li>지금 없으면 나중에 첫 화면의 [신청 확인]에서 올려도 됩니다</li>
+      </ul>
+      <div id="travs"></div>
+    </div>
+    <div class="msg" id="m2"></div>
+    <button class="btn" id="b2" type="submit" disabled>등록하기</button>
+    <button class="link" type="button" data-go="home">나중에 등록하기</button>
+  </form>
+
+  <footer>
+    <div class="contact">
+      <a class="tel" id="tel"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span data-cfg="phone"></span></a>
+      <a class="kakao" id="kakao" href="https://pf.kakao.com/_bQeDX/chat" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.5 2 10.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.6c-.1.3.3.6.6.4l4.3-2.8c.5.1.9.1 1.4.1 5.5 0 10-3.5 10-7.9S17.5 3 12 3z"/></svg>카카오톡 문의</a>
+    </div>
+    <p class="legal">개인정보 수집: <span data-cfg="collector"></span><br>
+      Copyright © 2026 BLUE TOUR. All Rights Reserved.</p>
+  </footer>
+</div>
+
+<script>
+  // 데이터는 구글 Apps Script(아래 주소)가 처리한다. 화면만 여기(Netlify)에 있어 구글 안내 띠가 없다.
+  const API = 'https://script.google.com/macros/s/AKfycbzmdoRR6eovuEKXc26m5Iyd8_psNRg4TwJkjrzwJNU05Eb9OjnfYiRmjOnhqWW6elKa/exec';
+  // 지역별 값은 build_regions.py가 채운다 {여행지: {show 화면 이름, period 기간, country 국외 이전 국가}}. 서버로는 원래 여행지 이름을 보낸다
+  const PAGE = {"상하이": {"show": "상하이 (1명)", "period": "2027년 4월 ~ 5월", "country": "중국"}, "호치민": {"show": "호치민 (2명)", "period": "2027년 4월 ~ 5월", "country": "베트남"}};
+  const NAMES = Object.keys(PAGE);
+  const summary = r => [PAGE[r.region] ? PAGE[r.region].show : r.region, PAGE[r.region] && PAGE[r.region].period, ATTEND.includes(r.org) && r.org].filter(Boolean).join(' · ');
+  const ATTEND = ['참석', '불참'];
+  let attend = ''; // 서버 '소속' 칸에 저장된다
+  let CFG = null;
+  let me = null, state = null, sel = { region: '', date: '' }, busy = false;
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+
+  // text/plain 으로 보내야 브라우저가 사전 요청(CORS preflight) 없이 바로 보낸다
+  async function post(fn, args) {
+    const r = await fetch(API, { method: 'POST', body: JSON.stringify({ fn, args }) });
+    const j = await r.json();
+    if (j.err) { const e = new Error(j.err); e.retry = !!j.retry; throw e; }
+    return j.res;
+  }
+  // 수백 명이 한꺼번에 들어와 서버가 바쁠 때는 조금 기다렸다가 다시 시도한다
+  function call(fn, ...a) {
+    const args = fn === 'verify' ? { name: a[0], phone: a[1], emp: a[2] } : a[0];
+    return (async () => {
+      for (let i = 0; ; i++) {
+        try { return await post(fn, args); }
+        catch (e) {
+          if (i >= 3 || (/[가-힣]/.test(errText(e)) && !e.retry)) throw e;
+          await new Promise(r => setTimeout(r, 1500 * (i + 1) + Math.random() * 1000));
+        }
+      }
+    })();
+  }
+  function errText(e) { return String((e && e.message) || e || '').replace(/^(Exception|Error):\s*/, ''); }
+  function errMsg(e) { const t = errText(e); return /[가-힣]/.test(t) ? t : '접속이 많아 처리하지 못했습니다. 잠시 후 다시 눌러 주세요.'; }
+  function msg(el, text, kind) { el.className = 'msg' + (text ? ' ' + (kind || 'err') : ''); el.textContent = text || ''; }
+  function show(id) { ['apply', 'login', 'home', 'passport'].forEach(x => $('#' + x).classList.toggle('hide', x !== id)); window.scrollTo(0, 0); }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  $$('[data-go]').forEach(b => b.addEventListener('click', () => show(b.dataset.go)));
+
+  $$('.phone').forEach(i => i.addEventListener('input', e => {
+    const d = e.target.value.replace(/\D/g, '').slice(0, 11);
+    e.target.value = d.length < 4 ? d : d.length < 8 ? d.slice(0, 3) + '-' + d.slice(3)
+      : d.slice(0, 3) + '-' + d.slice(3, d.length - 4) + '-' + d.slice(-4);
+  }));
+
+  // 여행지 · 출발일 · 잔여석을 받아 화면을 채운다
+  (async function init() {
+    for (let i = 0; !CFG; i++) {
+      try { CFG = await (await fetch(API + '?api=config')).json(); }
+      catch (e) {
+        if (i >= 3) { $('#loader').textContent = '정보를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.'; return; }
+        await new Promise(r => setTimeout(r, 1500 * (i + 1)));
+      }
+    }
+    CFG.collector = '블루투어';
+    CFG.regions = NAMES.map(n => CFG.regions.find(r => r.name === n)).filter(Boolean);
+    CFG.thirdCountries = NAMES.map(n => PAGE[n].country).join(' · ');
+    $$('[data-cfg]').forEach(el => { el.textContent = CFG[el.dataset.cfg] ?? ''; });
+    $('#collectorBadge').textContent = '주관 · ' + CFG.collector;
+    $('#tel').href = 'tel:' + String(CFG.phone || '').replace(/\D/g, '');
+    $('#kakao').href = 'https://pf.kakao.com/_bQeDX/chat';
+    // 지역마다 출발일이 하나뿐이면(예: '출발일 추후 안내') 출발일 단계를 숨기고 번호를 당긴다
+    if (CFG.regions.every(r => r.dates.length === 1)) {
+      $('#dateSect').classList.add('hide');
+      $$('#apply .step i').filter(i => !i.closest('.hide')).forEach((i, n) => { i.textContent = n + 1; });
+    }
+    if (CFG.regions.length === 1) sel.region = CFG.regions[0].name;
+    drawRegions();
+    $('#loader').classList.add('hide');
+  })();
+
+  function drawRegions() {
+    const REGIONS = (CFG && CFG.regions) || [];
+    $('#regions').replaceChildren(...REGIONS.map(r => {
+      const b = el('button', 'region' + (r.name === sel.region ? ' on' : ''));
+      b.type = 'button';
+      b.append(el('b', '', PAGE[r.name].show), el('span', '', PAGE[r.name].period + ' 진행'));
+      b.addEventListener('click', () => { if (sel.region !== r.name) sel = { region: r.name, date: '' }; drawRegions(); });
+      return b;
+    }));
+    const r = REGIONS.find(x => x.name === sel.region);
+    // 국외 이전 국가는 고른 여행지에 맞춰 보여 준다
+    $$('[data-cfg="thirdCountries"]').forEach(e => { e.textContent = r ? PAGE[r.name].country : CFG.thirdCountries; });
+    if (r && r.dates.length === 1 && r.dates[0].left !== 0) sel.date = r.dates[0].label;
+    $('#dateHint').classList.toggle('hide', !!r);
+    $('#dates').replaceChildren(...(r ? r.dates : []).map(d => {
+      const b = el('button', 'date' + (d.label === sel.date ? ' on' : ''));
+      b.type = 'button';
+      b.append(el('span', '', d.label));
+      if (d.left != null) b.append(el('small', '', d.left > 0 ? d.left + '석 남음' : '마감'));
+      if (d.left === 0) b.disabled = true;
+      b.addEventListener('click', () => { sel.date = d.label; drawRegions(); });
+      return b;
+    }));
+  }
+
+  function setAttend(v) {
+    attend = v;
+    $$('.att').forEach(b => { b.classList.toggle('on', b.dataset.v === v); b.setAttribute('aria-pressed', String(b.dataset.v === v)); });
+  }
+  $$('.att').forEach(b => b.addEventListener('click', () => { setAttend(b.dataset.v); msg($('#m1')); }));
+
+  $('#apply').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    if (busy) return;
+    const name = $('#name').value.trim(), phone = $('#phone').value.trim();
+    if (!sel.region) return msg($('#m1'), '여행지를 골라 주세요.');
+    if (!sel.date) return msg($('#m1'), '신청이 마감되었습니다.');
+    if (!ATTEND.includes(attend)) return msg($('#m1'), '참석 또는 불참을 선택해 주세요.');
+    if (!name || phone.replace(/\D/g, '').length < 10) return msg($('#m1'), '성함과 휴대전화 번호를 입력해 주세요.');
+    const emp = $('#emp').value.trim();
+    if (!emp) return msg($('#m1'), '사번을 입력해 주세요.');
+    if (!checks.every(c => c.checked)) return msg($('#m1'), '필수 동의 항목에 모두 동의해 주세요.');
+    await run($('#b1'), $('#m1'), async () => {
+      const r = await call('apply', { region: sel.region, date: sel.date, name, phone, org: attend, emp, party: 1,
+        consents: { privacy: $('#cPrivacy').checked, unique: $('#cUnique').checked } });
+      if (!r.ok) return msg($('#m1'), r.msg);
+      me = { name, phone };
+      enter(r);
+      if (canPass()) openPassport(); else show('home');
+    });
+  });
+
+  $('#goLogin').addEventListener('click', () => { msg($('#mL')); show('login'); });
+  $('#login').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    if (busy) return;
+    const name = $('#lname').value.trim(), phone = $('#lphone').value.trim(), emp = $('#lemp').value.trim();
+    if (!name || phone.replace(/\D/g, '').length < 10) return msg($('#mL'), '성함과 휴대전화 번호를 입력해 주세요.');
+    if (!emp) return msg($('#mL'), '사번을 입력해 주세요.');
+    await run($('#bL'), $('#mL'), async () => {
+      const r = await call('verify', name, phone, emp);
+      if (!r.ok) return msg($('#mL'), r.msg);
+      me = { name, phone };
+      enter(r);
+      show('home');
+    });
+  });
+
+  async function run(btn, box, fn) {
+    busy = true; const t = btn.textContent; btn.disabled = true; btn.textContent = '처리 중…'; msg(box);
+    try { await fn(); } catch (e) { msg(box, errMsg(e)); }
+    finally { busy = false; btn.disabled = false; btn.textContent = t; }
+  }
+
+  // 서버가 참가자_명단 엑셀과 대조해 준 값: 참석 | 불참 | 참가자 아님 · ○○ 선택
+  function notListed() { return String(state.attend || '').startsWith('참가자 아님'); }
+  function canPass() { return !notListed() && state.org !== '불참'; }
+
+  function enter(r) {
+    state = r;
+    const out = notListed();
+    $('#hello').textContent = r.name + (out ? '님은 해당 대상자가 아닙니다' : r.org === '불참' ? '님, 불참으로 접수되었습니다' : '님, 참석으로 접수되었습니다');
+    $('#summary').classList.toggle('hide', out);
+    msg($('#mHome'), out ? '선택하신 여행지의 대상자 명단에서 확인되지 않습니다. 여행지 · 성함 · 휴대전화 번호 · 사번이 맞는지 확인해 주세요. 맞게 입력하셨다면 아래 연락처로 문의해 주세요.' : '');
+    const t = r.travelers[0];
+    $('#passSect').classList.toggle('hide', !canPass());
+    $('#pDesc').textContent = t ? '등록했습니다. 잘못 올렸다면 다시 올리면 새 파일로 바뀝니다.' : '항공권 발권에 필요합니다. 여권 사본을 등록해 주세요.';
+    const row = el('div', 'who'), l = el('div');
+    l.append(el('b', '', t ? t.name : r.name)); if (t && t.at) l.append(el('small', '', t.at + ' 등록'));
+    row.append(l, el('span', 'chip ' + (t ? 'yes' : 'no'), t ? '등록 완료' : '미등록'));
+    $('#whoList').replaceChildren(row);
+    $('#goPassport').textContent = t ? '다시 올리기' : '여권 등록하기';
+    $('#goPassport').className = 'btn' + (t ? ' line' : '');
+    $('#pSummary').textContent = $('#summary').textContent = summary(r);
+    renderInfo(r.info || []);
+  }
+  $('#goPassport').addEventListener('click', openPassport);
+  $('#goChange').addEventListener('click', () => {
+    sel = { region: state.region, date: state.date }; drawRegions();
+    $('#name').value = me.name; $('#phone').value = me.phone;
+    setAttend(ATTEND.includes(state.org) ? state.org : ''); $('#emp').value = state.emp || '';
+    msg($('#m1')); show('apply');
+  });
+
+  function renderInfo(items) {
+    const notices = items.filter(i => i.kind === '공지');
+    const days = items.filter(i => i.kind === '일정');
+    const files = items.filter(i => i.kind === '자료');
+    $('#notices').replaceChildren(...notices.map(i => {
+      const d = el('div', 'notice'); d.append(el('b', '', i.title)); if (i.body) d.append(el('p', '', i.body)); return d;
+    }));
+    $('#days').replaceChildren(...days.map(i => {
+      const d = el('div', 'day'), t = el('div'); t.append(el('b', '', i.title)); if (i.body) t.append(el('p', '', i.body));
+      d.append(el('i'), t); return d;
+    }));
+    $('#files').replaceChildren(...files.map(i => {
+      const d = el('div', 'file'), t = el('div'); t.append(el('b', '', i.title)); if (i.body) t.append(el('p', '', i.body));
+      d.append(t);
+      if (i.link) { const a = el('a', '', '열기'); a.href = i.link; a.target = '_blank'; a.rel = 'noopener'; d.append(a); }
+      return d;
+    }));
+    $('#secDays').classList.toggle('hide', !days.length);
+    $('#secFiles').classList.toggle('hide', !files.length);
+    $('#infoCard').classList.toggle('hide', !items.length);
+    $('#secDays').style.marginTop = notices.length ? '' : '14px';
+  }
+
+  const OK_TYPES = ['image/jpeg', 'image/jpg', 'image/png', 'image/heic', 'image/heif', 'image/webp', 'application/pdf'];
+  let travs = [];
+
+  function openPassport() {
+    msg($('#mHome')); msg($('#m2'));
+    const names = state.travelers.map(t => t.name);
+    if (!names.includes(state.name)) names.unshift(state.name);
+    travs = Array.from({ length: state.party }, (_, i) => ({ name: names[i] || '', file: null,
+      done: state.travelers.some(t => t.name === names[i]) }));
+    drawTravs();
+    show('passport');
+    refresh();
+  }
+  function drawTravs() {
+    const maxMb = (CFG && CFG.maxMb) || 10;
+    $('#travs').replaceChildren(...travs.map((t, i) => {
+      const box = el('div', 'trav'), h = el('div', 'trav-h');
+      h.append(el('b', '', i ? '일행 ' + i : '본인'));
+      if (t.done) h.append(el('span', 'chip yes', '등록 완료 · 다시 올리기 가능'));
+      const nm = el('input'); nm.type = 'text'; nm.placeholder = '여권과 같은 한글 성함'; nm.value = t.name;
+      if (!i || t.done) nm.readOnly = true;
+      nm.addEventListener('input', () => { t.name = nm.value.trim(); refresh(); });
+      const id = 'f' + i, drop = el('label', 'drop'), inp = el('input'), picked = el('div', 'picked');
+      drop.htmlFor = id;
+      drop.append(el('b', '', '여권 사진 촬영 또는 파일 선택'), el('span', '', 'JPG · PNG · HEIC · PDF, 최대 ' + maxMb + 'MB'));
+      inp.type = 'file'; inp.id = id; inp.accept = 'image/*,application/pdf';
+      inp.addEventListener('change', () => pick(t, inp, drop, picked));
+      box.append(h, nm, drop, inp, picked);
+      return box;
+    }));
+  }
+  function guessType(f) {
+    if (f.type) return f.type.toLowerCase();
+    const ext = (f.name.split('.').pop() || '').toLowerCase();
+    return { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', heic: 'image/heic', heif: 'image/heif', pdf: 'application/pdf' }[ext] || '';
+  }
+  function readB64(blob) {
+    return new Promise((res, rej) => {
+      const fr = new FileReader();
+      fr.onload = () => res(String(fr.result).split(',')[1]);
+      fr.onerror = rej;
+      fr.readAsDataURL(blob);
+    });
+  }
+  function shrink(file) {
+    return new Promise(res => {
+      const url = URL.createObjectURL(file), img = new Image();
+      img.onload = () => {
+        const s = Math.min(1, 2400 / Math.max(img.naturalWidth, img.naturalHeight));
+        const cv = document.createElement('canvas');
+        cv.width = Math.round(img.naturalWidth * s); cv.height = Math.round(img.naturalHeight * s);
+        cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+        cv.toBlob(b => { URL.revokeObjectURL(url); res(b && b.size < file.size ? b : null); }, 'image/jpeg', 0.9);
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); res(null); };
+      img.src = url;
+    });
+  }
+  function fmtSize(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + 'MB' : Math.ceil(n / 1024) + 'KB'; }
+
+  async function pick(t, inp, drop, picked) {
+    const f = inp.files && inp.files[0];
+    if (!f) return;
+    msg($('#m2'));
+    const maxMb = (CFG && CFG.maxMb) || 10;
+    const MAX = maxMb * 1024 * 1024;
+    let type = guessType(f);
+    if (!OK_TYPES.includes(type)) { inp.value = ''; return msg($('#m2'), 'JPG · PNG · HEIC · PDF 파일만 올릴 수 있습니다.'); }
+    let blob = f, name = f.name;
+    if (type.startsWith('image/')) {
+      const small = await shrink(f);
+      if (small) { blob = small; type = 'image/jpeg'; name = name.replace(/\.[^.]+$/, '') + '.jpg'; }
+    }
+    if (blob.size > MAX) { inp.value = ''; return msg($('#m2'), '파일이 ' + maxMb + 'MB를 넘습니다. 사진을 다시 찍어 올려 주세요.'); }
+    t.file = { name, type, b64: await readB64(blob) };
+    const isPdf = type === 'application/pdf';
+    const thumb = isPdf ? el('div', 'pdf', 'PDF') : el('img');
+    if (!isPdf) thumb.src = URL.createObjectURL(blob);
+    const meta = el('div', 'meta'); meta.append(el('div', '', f.name), el('div', '', fmtSize(blob.size)));
+    const re = el('button', '', '다시 선택'); re.type = 'button';
+    re.addEventListener('click', () => { inp.value = ''; inp.click(); });
+    picked.replaceChildren(thumb, meta, re);
+    drop.classList.add('hide'); picked.classList.add('on');
+    refresh();
+  }
+
+  const checks = $$('.c');
+  function refresh() {
+    $('#cAll').checked = checks.every(c => c.checked);
+    $('#b2').disabled = busy || !travs.some(t => t.file && t.name);
+  }
+  $('#cAll').addEventListener('change', e => { checks.forEach(c => c.checked = e.target.checked); refresh(); });
+  checks.forEach(c => c.addEventListener('change', refresh));
+  $$('.more').forEach(b => b.addEventListener('click', () => {
+    const d = document.getElementById(b.dataset.for);
+    d.classList.toggle('on');
+    b.textContent = d.classList.contains('on') ? '닫기' : '보기';
+  }));
+
+  $('#passport').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    if (busy || $('#b2').disabled) return;
+    const todo = travs.filter(t => t.file && t.name);
+    const names = travs.map(t => t.name.replace(/\s/g, '')).filter(Boolean);
+    if (new Set(names).size !== names.length) return msg($('#m2'), '같은 성함이 두 번 있습니다. 성함을 확인해 주세요.');
+    busy = true; refresh(); msg($('#m2'));
+    let r = null, n = 0;
+    try {
+      for (const t of todo) {
+        $('#b2').textContent = '올리는 중… (' + (++n) + '/' + todo.length + ')';
+        r = await call('submitPassport', {
+          name: me.name, phone: me.phone, traveler: t.name, file: t.file });
+        t.file = null; t.done = true;
+      }
+      enter(r);
+      show('home');
+      msg($('#mHome'), '여권 사본이 등록되었습니다.', 'info');
+    } catch (e) {
+      if (r) enter(r);
+      msg($('#m2'), (n > 1 ? (n - 1) + '건은 등록되었고, ' : '') + errMsg(e));
+    } finally {
+      busy = false; $('#b2').textContent = '등록하기'; refresh();
+    }
+  });
+</script>
+</body>
+</html>
